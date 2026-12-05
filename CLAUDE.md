@@ -68,3 +68,5 @@ All four plugins declare dev/test deps under `[project.optional-dependencies].de
 - Don't add features, hooks, or abstractions to the scripts unless asked; they're deliberately minimal.
 - Don't centralise plugin unit-test fixtures. Each plugin keeps its own `tests/` folder for unit tests. The **E2E** suite is the one exception and lives in `tests/e2e/` in this repo — it parametrizes over sample files that still live with each plugin at `<plugin>/tests/samples/<stem>.<ext>` + `<stem>.expected.ofx`. No samples live in the testbed itself.
 - `scripts/sync-upstream.sh` must stay read-only — do not add an auto-merge path.
+
+Privacy rules for every repo in this testbed: see [AGENTS.md](AGENTS.md).
